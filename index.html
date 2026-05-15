@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Moderno</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Topo -->
+        <div class="card welcome-card">
+            <div class="greeting">
+                <h1 id="greeting-text">Bom dia, GIULIANA</h1>
+                <p>Aqui está o resumo do seu dia.</p>
+            </div>
+            <div class="time-display">
+                <div class="time" id="time-text">00:00:00</div>
+                <div class="date" id="date-text">Carregando data...</div>
+            </div>
+        </div>
+
+        <!-- Coluna Esquerda -->
+        <div class="left-column">
+
+            <!-- Gráfico de E-mails -->
+            <div class="card chart-card">
+                <div class="card-header">
+                    <h2>Volume de E-mails</h2>
+                    <span class="badge outline">Esta Semana</span>
+                </div>
+                <div class="chart-container" id="email-chart">
+                    <!-- Gerado por JS -->
+                </div>
+            </div>
+
+            <!-- Agenda do Dia -->
+            <div class="card agenda-card">
+                <div class="card-header">
+                    <h2>Agenda do Dia</h2>
+                    <span class="badge">Hoje</span>
+                </div>
+                <div class="agenda-list">
+
+                    <!-- Passado -->
+                    <div class="agenda-item past">
+                        <div class="agenda-time">
+                            <span>09:00</span>
+                            <span class="duration">1h</span>
+                        </div>
+                        <div class="agenda-divider"></div>
+                        <div class="agenda-content">
+                            <h3>Planejamento Semanal</h3>
+                            <div class="agenda-meta">
+                                <svg class="icon-svg" width="14" height="14" viewBox="0 0 24 24">
+                                    <path d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14v-4z">
+                                    </path>
+                                    <rect x="3" y="6" width="12" height="12" rx="2" ry="2"></rect>
+                                </svg>
+                                Vídeo
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Próximo / Atual -->
+                    <div class="agenda-item active">
+                        <div class="agenda-time">
+                            <span>11:30</span>
+                            <span class="duration">1h</span>
+                        </div>
+                        <div class="agenda-divider"></div>
+                        <div class="agenda-content">
+                            <h3>Reunião de Alinhamento</h3>
+                            <div class="agenda-meta">
+                                <svg class="icon-svg" width="14" height="14" viewBox="0 0 24 24">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="12" y1="8" x2="12" y2="16"></line>
+                                    <line x1="8" y1="12" x2="16" y2="12"></line>
+                                </svg>
+                                Presencial
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Futuro -->
+                    <div class="agenda-item">
+                        <div class="agenda-time">
+                            <span>15:00</span>
+                            <span class="duration">2h</span>
+                        </div>
+                        <div class="agenda-divider"></div>
+                        <div class="agenda-content">
+                            <h3>Tempo de Foco (Deep Work)</h3>
+                            <div class="agenda-meta">
+                                <svg class="icon-svg" width="14" height="14" viewBox="0 0 24 24">
+                                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                                </svg>
+                                Trabalho individual
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Microcards (Inspiração, Pausa Consciente, Estado Mental) -->
+            <div class="microcards-container">
+                <div class="card microcard">
+                    <h4>Inspiração</h4>
+                    <p>"Um navio no porto é seguro, mas não é para isso que os navios são construídos."</p>
+                    <span>– GRACE HOPPER</span>
+                </div>
+                <div class="card microcard">
+                    <h4>Pausa Consciente</h4>
+                    <p id="wellness-message">Hora de hidratar-se.</p>
+                </div>
+                <div class="card microcard">
+                    <h4>Estado Mental</h4>
+                    <ul class="mental-state-list">
+                        <li>Clareza</li>
+                        <li>Presença</li>
+                        <li>Continuidade</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Coluna Direita -->
+        <div class="right-column">
+
+            <!-- Tarefas -->
+            <div class="card tasks-card">
+                <div class="card-header">
+                    <h2>Minhas Tarefas</h2>
+                    <span class="badge">2 Pendentes</span>
+                </div>
+
+                <ul class="task-list">
+                    <li>
+                        <label class="task-item">
+                            <input type="checkbox">
+                            <div class="checkbox"></div>
+                            <div class="task-content">
+                                <div class="task-title">Revisar e-mails da equipe</div>
+                                <div class="task-time">
+                                    <svg class="icon-svg" width="14" height="14" viewBox="0 0 24 24">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12 6 12 12 16 14"></polyline>
+                                    </svg>
+                                    09:00 - 10:00
+                                </div>
+                            </div>
+                        </label>
+                    </li>
+                    <li>
+                        <label class="task-item">
+                            <input type="checkbox">
+                            <div class="checkbox"></div>
+                            <div class="task-content">
+                                <div class="task-title">Responder relatórios</div>
+                                <div class="task-time">
+                                    <svg class="icon-svg" width="14" height="14" viewBox="0 0 24 24">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12 6 12 12 16 14"></polyline>
+                                    </svg>
+                                    13:30 - 14:00
+                                </div>
+                            </div>
+                        </label>
+                    </li>
+                    <li>
+                        <label class="task-item">
+                            <input type="checkbox" checked>
+                            <div class="checkbox"></div>
+                            <div class="task-content">
+                                <div class="task-title">Café da manhã com o time</div>
+                                <div class="task-time">
+                                    <svg class="icon-svg" width="14" height="14" viewBox="0 0 24 24">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12 6 12 12 16 14"></polyline>
+                                    </svg>
+                                    07:30 - 08:30
+                                </div>
+                            </div>
+                        </label>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Widgets -->
+            <div class="card widget-card">
+                <div class="widget-icon-wrapper">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </div>
+                <div class="widget-info">
+                    <h3>24°C</h3>
+                    <p>Campo Grande - MS</p>
+                </div>
+            </div>
+
+            <div class="card widget-card productivity">
+                <div class="card-header" style="margin-bottom: 0;">
+                    <h2 style="font-size: 1.2rem; font-weight: 500;">Produtividade</h2>
+                    <span class="badge success">Ótimo</span>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-info">
+                        <span>Tarefas concluídas</span>
+                        <span>65%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 65%;"></div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+        <!-- Footer -->
+        <div class="dashboard-footer">
+            <div class="moon-phase">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <span>Fase da lua: <span id="moon-phase-text">Calculando...</span></span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
